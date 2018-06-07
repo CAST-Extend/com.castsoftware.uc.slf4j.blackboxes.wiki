@@ -67,10 +67,17 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named SLF4J.jar has been loaded correctly         
-2018-06-07 15:12:52,755 DEBUG CastIL.Logger.LogWrapper DebugFormat **Adding document SLF4J.jar**
-2) Check that the search **Process flaw 16 of 20 : Log Forging** has a decent number of entrypoints (the number of calls to SLF4J target methods (info, warn, error, fatal, trace) is the number of flaw searches.
+1) Check that the custom blackbox named **SLF4J.jar** has been loaded correctly         
+2018-06-07 17:28:48,647 INFO  CastIL.Application **AddBlackbox Adding blackbox**  C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.slf4j.blackboxes.2.1.0\configuration\blackboxes\**SLF4J.blackbox.xml**    
+2018-06-07 17:28:48,652 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating SLF4J.jar**    
+2018-06-07 17:28:48,713 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Log.write([cast#lib]!!0)    
+...    
 
+in other circumstance , the following message could also be found :
+2018-06-07 15:12:52,755 DEBUG CastIL.Logger.LogWrapper DebugFormat **Adding document SLF4J.jar**    
+
+2) Check that the search **Process flaw 16 of 20 : Log Forging** has a decent number of entrypoints (the number of calls to SLF4J target methods (info, warn, error, fatal, trace) is the number of flaw searches.
+Tested= 0 entrypoints, Found= 0 flaws     would be the sign that either the application does not use SLF4J directly, or that the blackbox did not apply correctly.
 
 
 <a name="expect"></a>
