@@ -99,13 +99,14 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- methods other than logging record should also be defined, as collection
+- methods other than logging record should also be defined, as collection    
+- logging method with Marker parameter are not defined    
 
 ## Release Notes
 
 ## Version 2.1.0 Release Notes
 * Initial publication
-*  Define 25 target for Log forging : [cast#lib]Log.write
+*  Define 25 target methods for Log forging : [cast#lib]Log.write
 *  No other method defined
 ## Version 2.1.1 Release Notes
 * Some future enhancement
