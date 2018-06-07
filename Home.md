@@ -65,10 +65,11 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described below:
-SecurityAnalyzer.log     
-1) Check that the custom blackbox named SLF4J.jar has been loaded correctly     
-2) Check that the search **Process flaw 16 of 20 : Log Forging** has a decent number of entrypoint (the number of calls to SLF4J target methods (info, warn, error, fatal, trace,...)
+* Check the logs described below:     
+**SecurityAnalyzer.log**     
+1) Check that the custom blackbox named SLF4J.jar has been loaded correctly         
+2018-06-07 15:12:52,755 DEBUG CastIL.Logger.LogWrapper DebugFormat **Adding document SLF4J.jar**
+2) Check that the search **Process flaw 16 of 20 : Log Forging** has a decent number of entrypoints (the number of calls to SLF4J target methods (info, warn, error, fatal, trace) is the number of flaw searches.
 
 
 
@@ -97,6 +98,8 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication
+*  Define 25 target for Log forging : [cast#lib]Log.write
+*  No other method defined
 ## Version 2.1.1 Release Notes
 * Some future enhancement
 
