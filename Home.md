@@ -93,3 +93,10 @@ none
 
 - methods other than logging record should also be defined, as collection
 
+## Release Notes
+
+## Version 2.1.0 Release Notes
+* Initial publication
+## Version 2.1.1 Release Notes
+* Prolint results integration
+
